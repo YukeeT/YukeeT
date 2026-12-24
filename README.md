@@ -16,31 +16,27 @@ This is where I build my projects. Some are hidden in the fog until release.
 
 ## What stands here already
 
-<table>
-  <tr>
-    <td width="200">
-      <a href="https://yukeet.github.io/#nexify"><img src="./nexify.gif" width="180" alt="Nexify tower"></a>
-    </td>
-    <td>
-      <h3>Nexify</h3>
-      <p><b>🔒 Private repository</b></p>
-      <p>A workspace for teams: projects, kanban boards, a calendar, time tracking and reports in one place. Access depends on a person's position, with a dark theme and English and Russian built in.</p>
-      <p><code>ASP.NET Core</code> <code>EF Core</code> <code>SQL Server</code> <code>React</code></p>
-      <p><a href="https://yukeet.github.io/#nexify">Walk up to the tower</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="200">
-      <a href="https://yukeet.github.io/#gestureos"><img src="./gestureos.gif" width="180" alt="GestureOS tower"></a>
-    </td>
-    <td>
-      <h3>GestureOS</h3>
-      <p><b>🔒 Private repository</b></p>
-      <p>Teach your computer your own gestures, then control it with them. One gesture can launch a whole set of actions, in sequence or in parallel, right up to terminal commands.</p>
-      <p><a href="https://yukeet.github.io/#gestureos">Walk up to the tower</a></p>
-    </td>
-  </tr>
-</table>
+### Nexify
+
+<a href="https://yukeet.github.io/#nexify"><img src="./nexify.gif" width="160" alt="Nexify tower"></a>
+
+**🔒 Private repository**
+
+A workspace for teams: projects, kanban boards, a calendar, time tracking and reports in one place. Access depends on a person's position, with a dark theme and English and Russian built in.
+
+`ASP.NET Core` `EF Core` `SQL Server` `React`
+
+[Walk up to the tower](https://yukeet.github.io/#nexify)
+
+### GestureOS
+
+<a href="https://yukeet.github.io/#gestureos"><img src="./gestureos.gif" width="160" alt="GestureOS tower"></a>
+
+**🔒 Private repository**
+
+Teach your computer your own gestures, then control it with them. One gesture can launch a whole set of actions, in sequence or in parallel, right up to terminal commands.
+
+[Walk up to the tower](https://yukeet.github.io/#gestureos)
 
 ## Send an owl
 

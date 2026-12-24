@@ -16,31 +16,27 @@
 
 ## Что уже построено
 
-<table>
-  <tr>
-    <td width="200">
-      <a href="https://yukeet.github.io/?lang=ru#nexify"><img src="./nexify.gif" width="180" alt="Башня Nexify"></a>
-    </td>
-    <td>
-      <h3>Nexify</h3>
-      <p><b>🔒 Приватный репозиторий</b></p>
-      <p>Рабочее пространство для команд: проекты, канбан-доски, календарь, учёт времени и отчёты в одном месте. Права зависят от должности, есть тёмная тема, русский и английский языки.</p>
-      <p><code>ASP.NET Core</code> <code>EF Core</code> <code>SQL Server</code> <code>React</code></p>
-      <p><a href="https://yukeet.github.io/?lang=ru#nexify">Подойти к башне</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="200">
-      <a href="https://yukeet.github.io/?lang=ru#gestureos"><img src="./gestureos.gif" width="180" alt="Башня GestureOS"></a>
-    </td>
-    <td>
-      <h3>GestureOS</h3>
-      <p><b>🔒 Приватный репозиторий</b></p>
-      <p>Научи компьютер своим жестам, а потом управляй им с их помощью. Один жест запускает целый набор действий, по очереди или одновременно, вплоть до команд в терминале.</p>
-      <p><a href="https://yukeet.github.io/?lang=ru#gestureos">Подойти к башне</a></p>
-    </td>
-  </tr>
-</table>
+### Nexify
+
+<a href="https://yukeet.github.io/?lang=ru#nexify"><img src="./nexify.gif" width="160" alt="Башня Nexify"></a>
+
+**🔒 Приватный репозиторий**
+
+Рабочее пространство для команд: проекты, канбан-доски, календарь, учёт времени и отчёты в одном месте. Права зависят от должности, есть тёмная тема, русский и английский языки.
+
+`ASP.NET Core` `EF Core` `SQL Server` `React`
+
+[Подойти к башне](https://yukeet.github.io/?lang=ru#nexify)
+
+### GestureOS
+
+<a href="https://yukeet.github.io/?lang=ru#gestureos"><img src="./gestureos.gif" width="160" alt="Башня GestureOS"></a>
+
+**🔒 Приватный репозиторий**
+
+Научи компьютер своим жестам, а потом управляй им с их помощью. Один жест запускает целый набор действий, по очереди или одновременно, вплоть до команд в терминале.
+
+[Подойти к башне](https://yukeet.github.io/?lang=ru#gestureos)
 
 ## Отправить сову
 
